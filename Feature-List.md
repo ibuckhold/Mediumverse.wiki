@@ -1,7 +1,3 @@
-
-* Bonus: Topics/categories
-* Bonus: Bookmarks
-
 # Features
 ## New account creation, login, and guest/demo login
 ## Hosting on Heroku
@@ -18,3 +14,6 @@
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
+## Bonus Features
+### Topics/categories
+### Bookmarks
