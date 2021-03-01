@@ -1,11 +1,31 @@
-# Features
+# FEATURES
 ## New account creation, login, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in.
+* Logged in users are directed to their profile page which displays their fauxstory.
+* Logged out users are directed to a page displaying several recent fauxstory.
 ## Hosting on Heroku
 ## 4 Features
 ### Stories
+* Logged in users can create/add fauxstories
+* Logged in users can edit their fauxstories
+* All users can view a sampling of recent fauxstories
+* Logged in users can add images/gifs/videos/links to their fauxstories
 ### Commenting on stories
+* Logged in users can post fauxcomments on fauxstories.
+* Logged in users can edit and delete their own fauxcomments.
+* All users can view fauxcomments on fauxstories.
+* Logged in users can fauxcomment on another user's fauxcomment
 ### Follows and feed
+* Logged in users can follow other registered users
+* User's feed shows up with it's followers' posts/stories
+* User's feed has a list of stories from users they're following
+* User's feed can be sorted by most recent or most popular or random
 ### Likes
+* Logged in users can clap other user's comments
+* Logged in users can remove their own fauxclap from fauxcomments and fauxstories.
+* All users can see how many users have fauxclapped a fauxstory or fauxcomment.
 ## A production README file for your GitHub repository containing
 * Brief explanation of what the app is and does
 * Link to live site
