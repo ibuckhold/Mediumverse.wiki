@@ -37,10 +37,11 @@
 * Code snippets to highlight the best code
 ## Bonus Features
 ### Topics/categories
+* Clicking on a category lists all articles that have that category tag
+* Search for specific category, will lists all articles that fall under that category
+* 15 Large Categories - BONUS: subcategories
 * Current Medium categories apply, in addition to:
-* Civilian Thoughts
-* Spouses of Superpeople
-* Games/Sports (Team strengths reversed)
+* Examples( Civilian Thoughts, Spouses of Superpeople, Games/Sports (Team strengths reversed))
 ### Bookmarks
 * User can create/delete folders for their bookmarks including general bucket
 * User can rename folders for their bookmarks
