@@ -13,7 +13,7 @@
 * Logged in users can edit their fauxstories
 * All users can view a sampling of recent fauxstories
 * Logged in users can add images/gifs/videos/links to their fauxstories
-### Commenting on stories
+### Commenting
 * Logged in users can post fauxcomments on fauxstories.
 * Logged in users can edit and delete their own fauxcomments.
 * All users can view fauxcomments on fauxstories.
