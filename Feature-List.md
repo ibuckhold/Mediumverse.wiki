@@ -40,8 +40,7 @@
 * Current Medium categories apply, in addition to:
 * Civilian Thoughts
 * Spouses of Superpeople
-* Games/Sports
-** Team strengths reversed
+* Games/Sports (Team strengths reversed)
 ### Bookmarks
 * User can create/delete folders for their bookmarks including general bucket
 * User can rename folders for their bookmarks
