@@ -20,7 +20,6 @@
 * Logged in users can fauxcomment on another user's fauxcomment
 ### Follows and feed
 * Logged in users can follow other registered users
-* User's feed shows up with it's followers' posts/stories
 * User's feed has a list of stories from users they're following
 * User's feed can be sorted by most recent or most popular or random
 ### Likes
