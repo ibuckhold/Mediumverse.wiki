@@ -5,6 +5,7 @@
 * Users can't use certain features without logging in.
 * Logged in users are directed to their profile page which displays their fauxstory.
 * Logged out users are directed to a page displaying several recent fauxstory.
+* Superheroes can verify your accounts with password/riddle/etc
 ## Hosting on Heroku
 ## 4 Features
 ### Stories
@@ -36,5 +37,16 @@
 * Code snippets to highlight the best code
 ## Bonus Features
 ### Topics/categories
-* sdfsd
+* Current Medium categories apply, in addition to:
+* Civilian Thoughts
+* Spouses of Superpeople
+* Games/Sports
+** Team strengths reversed
 ### Bookmarks
+* User can create/delete folders for their bookmarks including general bucket
+* User can rename folders for their bookmarks
+* User can add/remove articles to these folders or general bucket
+* User can rename bookmark for organization purposes
+### Classified for Superheroes/Supervillians
+* Articles can be marked as classified requiring superuser login to view
+* Only superusers can access classified articles, not normal users
