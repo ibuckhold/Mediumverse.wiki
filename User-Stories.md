@@ -4,7 +4,7 @@ The format of the user story outlines the type of user who wants this feature, w
 
 For example: As a logged in user, I want to be able to post a comment to a photo, so that I can express my thoughts on the photo.
 
-# Logged in Users
+# Logged in/Logged out Users
 ## Sign Up
 ### As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 *  When I'm on the /signup page:
