@@ -1,4 +1,4 @@
-# **Database Schema**
+# **Example Database Schema**
 
 ## `users`
 
