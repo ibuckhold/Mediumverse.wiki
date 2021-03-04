@@ -16,4 +16,4 @@ API routes that return JSON and that will be used by the frontend routes for acc
 Routes that return an HTML page that the user can interact with
 
 ## [README](./README)
-Document outlining our application
+Document the application
