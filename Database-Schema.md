@@ -1,1 +1,1 @@
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/60425ab9fcdcb6230b22cc41'> </iframe>
+[[images/DatabaseSchema]]
