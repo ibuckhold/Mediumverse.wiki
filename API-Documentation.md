@@ -16,7 +16,7 @@ A logged in user may view/create/update/delete comments on a story without causi
 * `PUT /api/stories/:id/comments/:id`
 
 # Likes
-A logged in user can Like or Unlike a story or comment with visible confirmation without causing a refresh/redirect.
+A logged in user can like or unlike a story or comment with visible confirmation without causing a refresh/redirect.
 * `POST /api/stories/:id/likes`
 * `POST /api/comments/:id/likes`
 * `DELETE /api/stories/:id/likes`
@@ -24,5 +24,7 @@ A logged in user can Like or Unlike a story or comment with visible confirmation
 
 # Follows
 A logged in user can follow or unfollow another user without causing a refresh/redirect.
+* `GET /api/users/:id/following`
+* `GET /api/users/:id/followers`
 * `POST /api/users/:id`
 * `DELETE /api/users/:id`
