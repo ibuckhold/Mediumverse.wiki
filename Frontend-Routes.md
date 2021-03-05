@@ -12,10 +12,10 @@ This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
 
-## /stories
+## /user
 ### /
-This page displays all the stories the user has created
-* `GET /stories`
+This page displays the user's stories list (aka their profile page)
+* `GET /user`
 
 ### /create
 This page creates a new user story
@@ -24,6 +24,6 @@ This page creates a new user story
 
 ### /:id
 This page displays a specific story the user has created
-* `GET /stories/:id`
-* `DELETE /stories/:id`
-* `PUT /stories/:id`
+* `GET /user/:id`
+* `DELETE /user/:id`
+* `PUT /user/:id`
