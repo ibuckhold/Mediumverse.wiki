@@ -21,7 +21,7 @@
 * As a logged out user, I want to be able to view stories
 * As a logged out user, I want to be able to view comments on users' stories
 * As a logged out user, I want to be able to view a user's followers
-   * By clicking on the followers button on the user's home page
+   * By clicking on the <followers> button on the user's home page
 
 # Logged In User
 ## Log Out 
@@ -47,12 +47,16 @@
       * The middle body section has trending stories
 
 ## Comments
-* As a logged in user, I want to be able to add/edit/delete my comment on another user's story.
 * As a logged in user, I want to be able to view comments on another user's stories.
+   * When I click the comments button on the user's story to open up the comments side pane
+* As a logged in user, I want to be able to add/edit/delete my comment on another user's story.
+   * When I am viewing a user's story
+      * The comments and the option to add/edit/delete my comment shows up on the side pane
 
 ## Follows & Feed
 * As a logged in user, I want to be able to see all the users I'm following as icons in a section on my homepage.
 * As a logged in user, I want to be able to view a user's followers
+   * By clicking on the <followers> button on the user's home page
 
 ## Likes 
 * As a logged in user, I want to be able to toggle like/unlike other users' stories
@@ -61,5 +65,4 @@
 # Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
    * When I'm on either the `/signup` or `/login` pages:
-      * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
+      * I can click on a Demo User button to log me in and allow me access as a normal user, so that I can test the site's features and functionality without needing to stop and enter credentials.
