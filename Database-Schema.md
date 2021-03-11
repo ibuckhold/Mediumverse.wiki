@@ -1,1 +1,1 @@
-![](https://github.com/ibuckhold/Team_Voyager_Project/blob/main/images/Database%20Schema.png)
+![](https://github.com/ibuckhold/Team_Voyager_Project/blob/main/public/images/Database%20Schema.png)
